@@ -1,4 +1,4 @@
-# Chapter 1 – Entanglement
+# Chapter 1 – Entangled Twin Boxes(Entanglement)
 
 ## Physics and definition
 Two magic boxes can share a special state called a Bell state (named after physicist John Bell), where each ball is random on its own, yet when both boxes are opened normally, both balls are always found on the same side. A single box has no definite state of its own; only the pair does. This is entanglement.

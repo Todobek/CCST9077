@@ -9,7 +9,7 @@
 
 export const TEXT = {
   intro: {
-    title: 'Chapter 1 · Entanglement',
+    title: 'Chapter 1 · Entangled Twin Boxes',
     body:
       'Alice and Bob are light-minutes apart (so far apart that even light needs minutes ' +
       'to travel between them) and share a row of entangled twin boxes.\n\n' +

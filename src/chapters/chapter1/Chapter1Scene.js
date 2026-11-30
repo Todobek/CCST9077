@@ -9,7 +9,7 @@ import { measurePair } from './simulation.js';
 import { TEXT } from './text.js';
 
 // ─────────────────────────────────────────────────────────────
-//  CHAPTER 1 · Entanglement   (design doc: Chapter1.md)
+//  CHAPTER 1 · Entangled Twin Boxes   (design doc: Chapter1.md)
 //
 //  Files in this folder:
 //   • Chapter1Scene.js – game flow (this file)

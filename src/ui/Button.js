@@ -40,7 +40,7 @@ export function createButton(scene, x, y, label, onClick, options = {}) {
   container.add([bg, text]);
   container.setSize(width, height);
   container.setInteractive(
-    new Phaser.Geom.Rectangle(-width / 2, -height / 2, width, height),
+    new Phaser.Geom.Rectangle(0, 0, width, height),
     Phaser.Geom.Rectangle.Contains
   );
   container.input.cursor = 'pointer';

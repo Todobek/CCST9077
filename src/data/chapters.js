@@ -13,8 +13,8 @@ export const CHAPTERS = [
   {
     number: 1,
     key: 'Chapter1',
-    title: 'To be announced',
-    description: 'Coming soon...',
+    title: 'Entanglement',
+    description: 'Can twin boxes send messages faster than light?',
     locked: false,
   },
   {

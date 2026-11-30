@@ -95,7 +95,7 @@ export default class ChapterSelectScene extends Phaser.Scene {
 
     card.setSize(CARD_W, CARD_H);
     card.setInteractive(
-      new Phaser.Geom.Rectangle(-CARD_W / 2, -CARD_H / 2, CARD_W, CARD_H),
+      new Phaser.Geom.Rectangle(0, 0, CARD_W, CARD_H),
       Phaser.Geom.Rectangle.Contains
     );
     card.input.cursor = 'pointer';

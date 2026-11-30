@@ -30,4 +30,9 @@ const config = {
   ],
 };
 
-export default new Phaser.Game(config);
+const game = new Phaser.Game(config);
+
+// Handy for debugging in the browser console during `npm run dev` (e.g. game.scene.getScenes(true)).
+if (import.meta.env.DEV) window.game = game;
+
+export default game;

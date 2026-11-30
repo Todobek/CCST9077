@@ -39,6 +39,8 @@ src/
   ui/
     Button.js                 reusable button: createButton(...)
     background.js             starfield + atom animation
+    InfoCard.js               pop-up text card with buttons: showInfoCard(...)
+    anim.js                   await-able helpers: wait(...), tweenAsync(...)
 public/
   assets/chapter1..4/         images, sounds, etc. for each chapter
 ```

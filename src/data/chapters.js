@@ -1,0 +1,41 @@
+// ─────────────────────────────────────────────────────────────
+//  CHAPTER LIST
+//  Edit titles / descriptions here — the Chapter Select screen
+//  is generated from this list automatically.
+//
+//  key:         must match the `key` in that chapter's Scene file
+//  title:       shown on the chapter card
+//  description: short one-line teaser on the card
+//  locked:      true = card is greyed out and can't be opened
+// ─────────────────────────────────────────────────────────────
+
+export const CHAPTERS = [
+  {
+    number: 1,
+    key: 'Chapter1',
+    title: 'To be announced',
+    description: 'Coming soon...',
+    locked: false,
+  },
+  {
+    number: 2,
+    key: 'Chapter2',
+    title: 'To be announced',
+    description: 'Coming soon...',
+    locked: false,
+  },
+  {
+    number: 3,
+    key: 'Chapter3',
+    title: 'To be announced',
+    description: 'Coming soon...',
+    locked: false,
+  },
+  {
+    number: 4,
+    key: 'Chapter4',
+    title: 'To be announced',
+    description: 'Coming soon...',
+    locked: false,
+  },
+];

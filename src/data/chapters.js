@@ -20,8 +20,8 @@ export const CHAPTERS = [
   {
     number: 2,
     key: 'Chapter2',
-    title: 'To be announced',
-    description: 'Coming soon...',
+    title: 'Beat the Referee',
+    description: 'Can Alice and Bob win more than they should?',
     locked: false,
   },
   {

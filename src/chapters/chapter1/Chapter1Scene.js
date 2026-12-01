@@ -3,6 +3,7 @@ import { COLORS, FONT_FAMILY } from '../../config.js';
 import { createButton } from '../../ui/Button.js';
 import { showInfoCard } from '../../ui/InfoCard.js';
 import { wait } from '../../ui/anim.js';
+import { TRIM, trimArt, fitArt } from '../../ui/art.js';
 import TwinBox from './TwinBox.js';
 import BitToggle from './BitToggle.js';
 import { measurePair } from './simulation.js';
@@ -45,15 +46,16 @@ export default class Chapter1Scene extends BaseChapterScene {
 
   preload() {
     const dir = 'assets/chapter1/';
-    this.load.svg('c1-box-closed', dir + 'box_closed.svg', { width: 240, height: 200 });
-    this.load.svg('c1-box-open', dir + 'box_open.svg', { width: 240, height: 200 });
-    this.load.svg('c1-ball', dir + 'ball.svg', { width: 80, height: 80 });
-    this.load.svg('c1-alice', dir + 'alice.svg', { width: 160, height: 160 });
-    this.load.svg('c1-bob', dir + 'bob.svg', { width: 160, height: 160 });
+    this.load.image('c1-box-closed', dir + 'box_closed.png');
+    this.load.image('c1-box-open', dir + 'box_open.png');
+    this.load.image('c1-ball', dir + 'ball.png');
+    this.load.image('c1-alice', dir + 'alice.png');
+    this.load.image('c1-bob', dir + 'bob.png');
   }
 
   create() {
     super.create();
+    trimArt(this, ['c1-box-closed', 'c1-box-open', 'c1-ball', 'c1-alice', 'c1-bob']);
 
     // Reset state every time the chapter starts (scene objects are reused on replay).
     this.stats = {
@@ -121,7 +123,7 @@ export default class Chapter1Scene extends BaseChapterScene {
   }
 
   addPerson(texture, name, y) {
-    this.add.image(L.avatarX, y - 12, texture).setDisplaySize(80, 80);
+    fitArt(this.add.image(L.avatarX, y - 12, texture, TRIM), 80, 80);
     this.add
       .text(L.avatarX, y + 36, name, { fontFamily: FONT_FAMILY, fontSize: '22px', fontStyle: 'bold', color: COLORS.text })
       .setOrigin(0.5, 0);

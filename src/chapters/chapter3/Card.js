@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
 import { tweenAsync } from '../../ui/anim.js';
+import { TRIM, fitArt } from '../../ui/art.js';
 
 export const CARD_W = 110;
 export const CARD_H = 156;
@@ -31,8 +32,8 @@ export function createArrow(scene, x, y, dir, length = 70) {
 export default class Card extends Phaser.GameObjects.Container {
   constructor(scene, x, y, color) {
     super(scene, x, y);
-    this.back = scene.add.image(0, 0, 'c3-card-back').setDisplaySize(CARD_W, CARD_H);
-    this.face = scene.add.image(0, 0, 'c3-card-back').setDisplaySize(CARD_W, CARD_H).setVisible(false);
+    this.back = fitArt(scene.add.image(0, 0, 'c3-card-back', TRIM), CARD_W, CARD_H);
+    this.face = scene.add.image(0, 0, 'c3-card-back', TRIM).setVisible(false);
 
     // Arrow showing this card's hidden quantum amplitude (+1 up / −1 down).
     this.arrow = scene.add.container(0, 0).setVisible(false);
@@ -58,7 +59,7 @@ export default class Card extends Phaser.GameObjects.Container {
 
   setColor(color) {
     this.color = color;
-    this.face.setTexture(`c3-card-${color}`).setDisplaySize(CARD_W, CARD_H);
+    fitArt(this.face.setTexture(`c3-card-${color}`, TRIM), CARD_W, CARD_H);
     this.faceUp = false;
     this.back.setVisible(true);
     this.face.setVisible(false);

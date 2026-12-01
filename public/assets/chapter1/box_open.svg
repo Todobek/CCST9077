@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="100" viewBox="0 0 120 100">
-  <!-- FILLER ART: opened twin box with Left / Right compartments. Replace with final art (keep 120x100). -->
-  <polygon points="8,26 112,26 102,4 18,4" fill="#7186ee" stroke="#9fb2ff" stroke-width="3" opacity="0.85"/>
-  <rect x="6" y="26" width="108" height="68" rx="8" fill="#2e3a8c" stroke="#9fb2ff" stroke-width="3"/>
-  <rect x="14" y="34" width="92" height="52" rx="5" fill="#0d1230"/>
-  <line x1="60" y1="36" x2="60" y2="84" stroke="#9fb2ff" stroke-width="2" stroke-dasharray="4 3"/>
-  <text x="37" y="82" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#3a4580" text-anchor="middle">L</text>
-  <text x="83" y="82" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#3a4580" text-anchor="middle">R</text>
-</svg>

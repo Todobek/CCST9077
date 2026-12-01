@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="110" height="156" viewBox="0 0 110 156">
-  <!-- FILLER ART: face-up black card. Replace with final art (keep 110x156). -->
-  <rect x="2" y="2" width="106" height="152" rx="10" fill="#f7f4ec" stroke="#1d1d26" stroke-width="3"/>
-  <path d="M0 -22 C6 -12 20 -6 20 4 C20 13 10 16 3 10 L6 20 L-6 20 L-3 10 C-10 16 -20 13 -20 4 C-20 -6 -6 -12 0 -22 Z" fill="#1d1d26" transform="translate(55 78) scale(1.6)"/>
-  <path d="M0 -22 C6 -12 20 -6 20 4 C20 13 10 16 3 10 L6 20 L-6 20 L-3 10 C-10 16 -20 13 -20 4 C-20 -6 -6 -12 0 -22 Z" fill="#1d1d26" transform="translate(18 22) scale(0.55)"/>
-  <path d="M0 -22 C6 -12 20 -6 20 4 C20 13 10 16 3 10 L6 20 L-6 20 L-3 10 C-10 16 -20 13 -20 4 C-20 -6 -6 -12 0 -22 Z" fill="#1d1d26" transform="translate(92 134) scale(0.55) rotate(180)"/>
-</svg>

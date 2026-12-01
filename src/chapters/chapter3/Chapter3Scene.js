@@ -4,6 +4,7 @@ import { createButton } from '../../ui/Button.js';
 import { showInfoCard } from '../../ui/InfoCard.js';
 import { createSlider } from '../../ui/Slider.js';
 import { wait, tweenAsync } from '../../ui/anim.js';
+import { trimArt } from '../../ui/art.js';
 import Card, { createArrow } from './Card.js';
 import Block, { BLOCK_W, BLOCK_H } from './Block.js';
 import {
@@ -72,13 +73,14 @@ export default class Chapter3Scene extends BaseChapterScene {
 
   preload() {
     const dir = 'assets/chapter3/';
-    this.load.svg('c3-card-back', dir + 'card_back.svg', { width: 220, height: 312 });
-    this.load.svg('c3-card-red', dir + 'card_red.svg', { width: 220, height: 312 });
-    this.load.svg('c3-card-black', dir + 'card_black.svg', { width: 220, height: 312 });
+    this.load.image('c3-card-back', dir + 'card_back.png');
+    this.load.image('c3-card-red', dir + 'card_red.png');
+    this.load.image('c3-card-black', dir + 'card_black.png');
   }
 
   create() {
     super.create();
+    trimArt(this, ['c3-card-back', 'c3-card-red', 'c3-card-black']);
 
     // Reset state every time the chapter starts (scene objects are reused on replay).
     this.actionButtons = [];

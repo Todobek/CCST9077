@@ -34,8 +34,8 @@ export const CHAPTERS = [
   {
     number: 4,
     key: 'Chapter4',
-    title: 'To be announced',
-    description: 'Coming soon...',
+    title: 'Clock Swarm',
+    description: 'Can 20 clocks measure time better together?',
     locked: false,
   },
 ];

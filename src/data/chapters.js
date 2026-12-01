@@ -27,8 +27,8 @@ export const CHAPTERS = [
   {
     number: 3,
     key: 'Chapter3',
-    title: 'To be announced',
-    description: 'Coming soon...',
+    title: "Deutsch's Game",
+    description: 'Do quantum computers really try every answer at once?',
     locked: false,
   },
   {

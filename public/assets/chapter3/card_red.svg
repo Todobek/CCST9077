@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="156" viewBox="0 0 110 156">
+  <!-- FILLER ART: face-up red card. Replace with final art (keep 110x156). -->
+  <rect x="2" y="2" width="106" height="152" rx="10" fill="#f7f4ec" stroke="#d63a3a" stroke-width="3"/>
+  <path d="M0 -22 L16 0 L0 22 L-16 0 Z" fill="#d63a3a" transform="translate(55 78) scale(1.6)"/>
+  <path d="M0 -22 L16 0 L0 22 L-16 0 Z" fill="#d63a3a" transform="translate(18 22) scale(0.55)"/>
+  <path d="M0 -22 L16 0 L0 22 L-16 0 Z" fill="#d63a3a" transform="translate(92 134) scale(0.55) rotate(180)"/>
+</svg>

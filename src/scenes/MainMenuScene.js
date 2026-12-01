@@ -44,6 +44,15 @@ export default class MainMenuScene extends Phaser.Scene {
       })
       .setOrigin(0.5);
 
+    // Credits at the bottom of the screen
+    this.add
+      .text(cx, height - 30, 'by Arsen and Merey', {
+        fontFamily: FONT_FAMILY,
+        fontSize: '18px',
+        color: COLORS.textMuted,
+      })
+      .setOrigin(0.5);
+
     // Gentle "breathing" glow on the title
     this.tweens.add({
       targets: title,

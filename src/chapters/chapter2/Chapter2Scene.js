@@ -4,6 +4,7 @@ import { createButton } from '../../ui/Button.js';
 import { showInfoCard } from '../../ui/InfoCard.js';
 import { TRIM, trimArt, fitArt } from '../../ui/art.js';
 import RuleCard from './RuleCard.js';
+import { addPivotFrame, PIVOT } from './Dial.js';
 import StrategyWall from './StrategyWall.js';
 import LoopPuzzle from './LoopPuzzle.js';
 import { playDialogue } from './Dialogue.js';
@@ -39,7 +40,7 @@ import { TEXT } from './text.js';
 //   • Dialogue.js      – story moments (portrait + line, click to advance)
 //   • cards.js         – showInfoCard + a small tag and optional drawing
 //   • checks.mjs       – automated checks of simulation.js (not part of the game)
-//  Art: public/assets/chapter2/  (filler SVGs, swap for final art)
+//  Art: public/assets/chapter2/  (hand-drawn PNGs; polarizer slits vertical = 0°)
 //
 //  Flow: intro → rules → Round 1 (classical, ≥ 3 attempts) →
 //        Round 2 (strategy wall → loop) → Round 3 (quantum dials) →
@@ -79,18 +80,18 @@ export default class Chapter2Scene extends BaseChapterScene {
   }
 
   preload() {
-    // Filler SVGs. For final PNG art: this.load.image('c2-alice', dir + 'alice.png'), etc.
     const dir = 'assets/chapter2/';
-    this.load.svg('c2-alice', dir + 'alice.svg', { width: 200, height: 200 });
-    this.load.svg('c2-bob', dir + 'bob.svg', { width: 200, height: 200 });
-    this.load.svg('c2-referee', dir + 'referee.svg', { width: 200, height: 200 });
-    this.load.svg('c2-photon', dir + 'photon.svg', { width: 40, height: 40 });
-    this.load.svg('c2-polarizer', dir + 'polarizer.svg', { width: 120, height: 120 });
+    this.load.image('c2-alice', dir + 'alice.png');
+    this.load.image('c2-bob', dir + 'bob.png');
+    this.load.image('c2-referee', dir + 'referee.png');
+    this.load.image('c2-photon', dir + 'photon.png');
+    this.load.image('c2-polarizer', dir + 'polarizer.png');
   }
 
   create() {
     super.create();
-    trimArt(this, ['c2-alice', 'c2-bob', 'c2-referee', 'c2-photon', 'c2-polarizer']);
+    trimArt(this, ['c2-alice', 'c2-bob', 'c2-referee', 'c2-photon']);
+    addPivotFrame(this, 'c2-polarizer'); // centred on the filter so it rotates in place
 
     // Reset state every time the chapter starts (scene objects are reused on replay).
     this.actionButtons = [];
@@ -677,7 +678,7 @@ export default class Chapter2Scene extends BaseChapterScene {
       layer.add([
         fitArt(this.add.image(cx + dir * 290, y, key, TRIM), 72, 72),
         label(cx + dir * 290, y + 52, name, color),
-        fitArt(this.add.image(cx + dir * 110, y, 'c2-polarizer', TRIM), 64, 64),
+        fitArt(this.add.image(cx + dir * 110, y, 'c2-polarizer', PIVOT), 64, 64),
         label(cx + dir * 110, y + 52, TEXT.photons.filter),
         fitArt(this.add.image(cx + dir * 195, y, 'c2-photon', TRIM), 30, 30),
       ]);

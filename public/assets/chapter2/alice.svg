@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
-  <!-- FILLER ART: Alice's avatar. Replace with final art (square, transparent background). -->
-  <circle cx="50" cy="50" r="48" fill="#ff7eb6" opacity="0.25"/>
-  <circle cx="50" cy="38" r="18" fill="#ff9ec9"/>
-  <path d="M18 88 C18 64 34 58 50 58 C66 58 82 64 82 88 Z" fill="#ff9ec9"/>
-  <circle cx="50" cy="50" r="48" fill="none" stroke="#ff9ec9" stroke-width="3"/>
-</svg>

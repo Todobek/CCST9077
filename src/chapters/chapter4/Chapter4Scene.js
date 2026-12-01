@@ -37,7 +37,7 @@ import { TEXT } from './text.js';
 //   • cards.js           – showInfoCard with tagged paragraphs
 //   • Tag.js             – STORY / SIMPLIFIED SIMULATION / REAL SCIENCE pills
 //   • checks.mjs         – automated checks of simulation.js (not part of the game)
-//  Art: public/assets/chapter4/  (filler clock SVG; Alice / Bob copied from Chapter 2)
+//  Art: public/assets/chapter4/  (clock.png; Alice / Bob copied from Chapter 2)
 //
 //  Flow: intro → stage1 → stage1_fail → stage2 → stage2_success →
 //        stage3_storm → stage3 → stage3_success → ending
@@ -63,7 +63,7 @@ export default class Chapter4Scene extends BaseChapterScene {
     const dir = 'assets/chapter4/';
     this.load.image('c4-alice', dir + 'alice.png');
     this.load.image('c4-bob', dir + 'bob.png');
-    this.load.svg('c4-clock', dir + 'clock.svg', { width: 128, height: 128 });
+    this.load.image('c4-clock', dir + 'clock.png');
   }
 
   create() {

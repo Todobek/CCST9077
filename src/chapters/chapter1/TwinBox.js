@@ -12,10 +12,10 @@ const BALL_SIZE = 28;
 // area (0 = left/top edge, 1 = right/bottom edge). Update these if the open box
 // is redrawn with the compartments in a different place.
 const BALL_SPOTS = {
-  L: { x: 0.29, y: 0.51 }, // centre of the left compartment
-  R: { x: 0.68, y: 0.51 }, // centre of the right compartment
+  L: { x: 0.3, y: 0.57 }, // centre of the left compartment
+  R: { x: 0.66, y: 0.57 }, // centre of the right compartment
 };
-const TRAY = { x: 0.1, y: 0.35, w: 0.78, h: 0.52 }; // the inside of the box (covered when hidden)
+const TRAY = { x: 0.12, y: 0.4, w: 0.72, h: 0.49 }; // the inside of the box (covered when hidden)
 
 /**
  * One magic box. Uses the textures loaded in Chapter1Scene.preload():
